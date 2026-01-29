@@ -147,5 +147,5 @@ Jika tidak memiliki akses SSH di hosting, gunakan endpoint berikut via browser u
 
 ## 🛠 Tech Stack
 - **Frontend**: React.js, Tailwind CSS, Lucide Icons, Vite.
-- **Backend**: Laravel 10, MySQL, Sanctum (Auth).
+- **Backend**: Laravel 11, MySQL, Sanctum (Auth).
 - **Fitur Tambahan**: Fonnte (WhatsApp Gateway), Chart.js (Dashboard), DomPDF (Export PDF).
