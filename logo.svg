@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background shape: Soft Blue Rounded Square (Visible on both Dark/Light) -->
+  <rect x="64" y="64" width="384" height="384" rx="64" ry="64" fill="#3B82F6" />
+  
+  <!-- Top Panel Area -->
+  <path d="M64 160h384v-32c0-35.3-28.7-64-64-64H128c-35.3 0-64 28.7-64 64v32z" fill="#2563EB" opacity="0.3" />
+  
+  <!-- Control Knob -->
+  <circle cx="128" cy="112" r="24" fill="#FFFFFF" />
+  
+  <!-- Display Panel -->
+  <rect x="280" y="96" width="120" height="32" rx="8" fill="#1E40AF" opacity="0.8" />
+  <rect x="290" y="106" width="20" height="12" rx="2" fill="#60A5FA" />
+  <rect x="320" y="106" width="70" height="12" rx="2" fill="#60A5FA" />
+
+  <!-- Door Outer Ring -->
+  <circle cx="256" cy="288" r="110" fill="#EBF8FF" />
+  
+  <!-- Door Inner Glass (Dark Blue) -->
+  <circle cx="256" cy="288" r="90" fill="#1E3A8A" />
+  
+  <!-- Water Wave Effect inside Glass -->
+  <path d="M176,308 c0,0, 20-20, 40-10 s30,20, 50,10 s30-20, 50-10 s40,10, 40,10 v60 c0,0-15,10-40,10 s-50-10-80-10 s-60,10-80,10 z" fill="#3B82F6" opacity="0.8" />
+  
+  <!-- Bubbles -->
+  <circle cx="230" cy="260" r="8" fill="white" opacity="0.6" />
+  <circle cx="280" cy="240" r="12" fill="white" opacity="0.4" />
+  <circle cx="260" cy="320" r="5" fill="white" opacity="0.5" />
+  
+  <!-- Shine/Reflection on Door -->
+  <path d="M200 230 Q 256 180 312 230" stroke="white" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.3" />
+
+  <!-- Shadow below (optional, for depth) -->
+  <path d="M96 448h320" stroke="#1D4ED8" stroke-width="8" stroke-linecap="round" opacity="0.2" />
+</svg>
